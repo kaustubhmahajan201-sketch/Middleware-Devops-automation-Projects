@@ -1,0 +1,10 @@
+
+URL HEALTH CHECK
+----------------------------------------------------------------------------------------
+RESULT   STATUS   TIME (ms)    URL
+----------------------------------------------------------------------------------------
+UP       200      20.17        http://127.0.0.1:8765/health
+DOWN     N/A      0.58         http://127.0.0.1:8766/health
+         Error: [Errno 111] Connection refused
+----------------------------------------------------------------------------------------
+Results saved to: /mnt/data/url-monitoring-health-check-final/url_monitoring_report.csv\n\nProcess exit code: 1\n
