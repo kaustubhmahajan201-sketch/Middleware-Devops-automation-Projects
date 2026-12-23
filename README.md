@@ -56,8 +56,7 @@ An automation script that monitors website availability, measures response times
 
 Technologies: Python, CSV, HTTP Monitoring
 
-📂 View Python Project
-
+📂 [View Python Project](https://github.com/kaustubhmahajan201-sketch/Middleware-Devops-automation-Projects/tree/main/Python/URL-Monitoring-Health-Check)
 ☕ 2. Oracle WebLogic – Installation on Windows
 
 A practical installation and configuration walkthrough covering:
